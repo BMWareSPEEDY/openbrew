@@ -3,19 +3,31 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 56;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1470401FAAFBDDEA8E10C598 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = ADEA459592F686854A0DDA08 /* Kingfisher */; };
+		2D1542DE8041A24E41559858 /* CircularProgressSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = E93F4518A8EB46520C6F464C /* CircularProgressSwiftUI */; };
+		48C14197A2424D3E861D1EDC /* DebouncedOnChange in Frameworks */ = {isa = PBXBuildFile; productRef = 54D54D02A1CEBB97E981957E /* DebouncedOnChange */; };
+		52BD4D08B5D6EAA2FD8616F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C48840A4B5061F7CFF08E78E /* Assets.xcassets */; };
+		6681491596CE41E3E7EC0FB0 /* AppStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86FB481A84840E05909F466D /* AppStrings.swift */; };
+		8161400FA0FD6FA108C2016B /* SuggestionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E5E410484D864FF41DC6239 /* SuggestionCard.swift */; };
+		990643A99DECBBCF652CD5A1 /* SwiftUI-Shimmer in Frameworks */ = {isa = PBXBuildFile; productRef = 02E34A2F9F2FE851AA13A8F2 /* SwiftUI-Shimmer */; };
+		C5464601B3E3FFA923AE17DD /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E374877BE1CD2745271F4B0 /* AppTheme.swift */; };
+		CDE946D4B3794CC4D124DFD7 /* Fuse in Frameworks */ = {isa = PBXBuildFile; productRef = EBA84A7ABAB5E4276CF462AB /* Fuse */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		4E5E410484D864FF41DC6239 /* SuggestionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SuggestionCard.swift; path = OpenBrew/Views/Explore/SuggestionCard.swift; sourceTree = SOURCE_ROOT; };
 		543EA0D52FA8C1CA0050B483 /* OpenBrew.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenBrew.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86FB481A84840E05909F466D /* AppStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppStrings.swift; path = OpenBrew/Resources/AppStrings.swift; sourceTree = SOURCE_ROOT; };
+		8E374877BE1CD2745271F4B0 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppTheme.swift; path = OpenBrew/Views/Shared/AppTheme.swift; sourceTree = SOURCE_ROOT; };
+		C48840A4B5061F7CFF08E78E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = OpenBrew/Assets.xcassets; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		543EA0D72FA8C1CA0050B483 /* OpenBrew */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = OpenBrew;
-			sourceTree = "<group>";
-		};
+		543EA0D72FA8C1CA0050B483 /* OpenBrew */ = {isa = PBXFileSystemSynchronizedRootGroup; path = OpenBrew; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -23,17 +35,34 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1470401FAAFBDDEA8E10C598 /* Kingfisher in Frameworks */,
+				48C14197A2424D3E861D1EDC /* DebouncedOnChange in Frameworks */,
+				990643A99DECBBCF652CD5A1 /* SwiftUI-Shimmer in Frameworks */,
+				2D1542DE8041A24E41559858 /* CircularProgressSwiftUI in Frameworks */,
+				CDE946D4B3794CC4D124DFD7 /* Fuse in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1F4E41D1B6F7BE345DBEF943 /* OpenBrew */ = {
+			isa = PBXGroup;
+			children = (
+				C48840A4B5061F7CFF08E78E /* Assets.xcassets */,
+			);
+			name = OpenBrew;
+			sourceTree = "<group>";
+		};
 		543EA0CC2FA8C1CA0050B483 = {
 			isa = PBXGroup;
 			children = (
 				543EA0D72FA8C1CA0050B483 /* OpenBrew */,
 				543EA0D62FA8C1CA0050B483 /* Products */,
+				86FB481A84840E05909F466D /* AppStrings.swift */,
+				8E374877BE1CD2745271F4B0 /* AppTheme.swift */,
+				4E5E410484D864FF41DC6239 /* SuggestionCard.swift */,
+				1F4E41D1B6F7BE345DBEF943 /* OpenBrew */,
 			);
 			sourceTree = "<group>";
 		};
@@ -65,6 +94,12 @@
 			);
 			name = OpenBrew;
 			packageProductDependencies = (
+				ADEA459592F686854A0DDA08 /* Kingfisher */,
+				54D54D02A1CEBB97E981957E /* DebouncedOnChange */,
+				56414B0C908D5FE9E62C886D /* ButtonKit */,
+				02E34A2F9F2FE851AA13A8F2 /* Shimmer */,
+				E93F4518A8EB46520C6F464C /* CircularProgress */,
+				EBA84A7ABAB5E4276CF462AB /* Fuse */,
 			);
 			productName = OpenBrew;
 			productReference = 543EA0D52FA8C1CA0050B483 /* OpenBrew.app */;
@@ -94,7 +129,15 @@
 			);
 			mainGroup = 543EA0CC2FA8C1CA0050B483;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			packageReferences = (
+				F22B4709BB022505989EA492 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				14C24E0FBC1476E9539E03C1 /* XCRemoteSwiftPackageReference "DebouncedOnChange" */,
+				7777421681598FFB4560FAFE /* XCRemoteSwiftPackageReference "SwiftUI-Shimmer" */,
+				CBFE42AF94DBC9B7EAF6F454 /* XCRemoteSwiftPackageReference "CircularProgressSwiftUI" */,
+				B7F74C30808E5C37A9746C71 /* XCRemoteSwiftPackageReference "fuse-swift" */,
+				1F3B428E94B23022EA7405D8 /* XCRemoteSwiftPackageReference "ButtonKit" */,
+			);
+			preferredProjectObjectVersion = 56;
 			productRefGroup = 543EA0D62FA8C1CA0050B483 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -109,6 +152,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BD4D08B5D6EAA2FD8616F3 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +163,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6681491596CE41E3E7EC0FB0 /* AppStrings.swift in Sources */,
+				C5464601B3E3FFA923AE17DD /* AppTheme.swift in Sources */,
+				8161400FA0FD6FA108C2016B /* SuggestionCard.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,11 +301,12 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Q9W3TNQMF9;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleIconFile = AppIcon;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -273,7 +321,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 5.9;
 			};
 			name = Debug;
 		};
@@ -286,11 +334,12 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Q9W3TNQMF9;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleIconFile = AppIcon;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -305,7 +354,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 5.9;
 			};
 			name = Release;
 		};
@@ -331,6 +380,90 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		14C24E0FBC1476E9539E03C1 /* XCRemoteSwiftPackageReference "DebouncedOnChange" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tunous/DebouncedOnChange";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.0;
+			};
+		};
+		1F3B428E94B23022EA7405D8 /* XCRemoteSwiftPackageReference "ButtonKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Dean151/ButtonKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.0;
+			};
+		};
+		7777421681598FFB4560FAFE /* XCRemoteSwiftPackageReference "SwiftUI-Shimmer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/markiv/SwiftUI-Shimmer";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.4.2;
+			};
+		};
+		B7F74C30808E5C37A9746C71 /* XCRemoteSwiftPackageReference "fuse-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/krisk/fuse-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.4.0;
+			};
+		};
+		CBFE42AF94DBC9B7EAF6F454 /* XCRemoteSwiftPackageReference "CircularProgressSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ArnavMotwani/CircularProgressSwiftUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.2;
+			};
+		};
+		F22B4709BB022505989EA492 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		02E34A2F9F2FE851AA13A8F2 /* Shimmer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7777421681598FFB4560FAFE /* XCRemoteSwiftPackageReference "SwiftUI-Shimmer" */;
+			productName = Shimmer;
+		};
+		54D54D02A1CEBB97E981957E /* DebouncedOnChange */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14C24E0FBC1476E9539E03C1 /* XCRemoteSwiftPackageReference "DebouncedOnChange" */;
+			productName = DebouncedOnChange;
+		};
+		56414B0C908D5FE9E62C886D /* ButtonKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F3B428E94B23022EA7405D8 /* XCRemoteSwiftPackageReference "ButtonKit" */;
+			productName = ButtonKit;
+		};
+		ADEA459592F686854A0DDA08 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F22B4709BB022505989EA492 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		E93F4518A8EB46520C6F464C /* CircularProgress */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CBFE42AF94DBC9B7EAF6F454 /* XCRemoteSwiftPackageReference "CircularProgressSwiftUI" */;
+			productName = CircularProgress;
+		};
+		EBA84A7ABAB5E4276CF462AB /* Fuse */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B7F74C30808E5C37A9746C71 /* XCRemoteSwiftPackageReference "fuse-swift" */;
+			productName = Fuse;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 543EA0CD2FA8C1CA0050B483 /* Project object */;
 }

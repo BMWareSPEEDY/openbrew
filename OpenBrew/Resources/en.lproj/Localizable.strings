@@ -1,0 +1,80 @@
+/* 
+  Localizable.strings
+  OpenBrew
+*/
+
+// Tabs
+"tab_home" = "Home";
+"tab_explore" = "Explore";
+"tab_installed" = "Installed";
+"tab_settings" = "Settings";
+
+// Actions
+"action_refresh_all" = "Refresh All";
+"action_brew_doctor" = "Brew Doctor";
+"action_storage" = "Storage";
+"action_cleanup" = "Cleanup";
+"action_fix_path" = "Fix PATH";
+
+// Operations
+"op_install" = "Install";
+"op_uninstall" = "Uninstall";
+"op_update" = "Update";
+"op_upgrade" = "Upgrade";
+
+// Home View
+"home_title" = "OpenBrew Hub";
+"home_subtitle_healthy" = "Your system is looking healthy.";
+"home_status_installed" = "Installed";
+"home_status_updates" = "Updates";
+"home_status_casks" = "Casks";
+"home_header_updates" = "Available Updates";
+"home_header_recommended" = "Recommended Casks";
+"home_header_quick_actions" = "Quick Actions";
+"home_up_to_date" = "Everything is up to date!";
+"home_view_all" = "View All";
+
+"home_action_doctor_desc" = "Check system health";
+"home_action_cleanup_desc" = "Free up disk space";
+"home_action_fix_path_desc" = "Fix shell environment";
+"home_action_storage_desc" = "Analyze disk usage";
+"home_action_refresh_desc" = "Sync latest data";
+
+// Shared
+"shared_retry" = "Retry";
+"shared_loading" = "Loading...";
+"shared_error" = "Error";
+"shared_done" = "Done";
+
+// Explore View
+"explore_search_placeholder" = "Search packages...";
+"explore_smart_suggestions" = "Smart Suggestions";
+"explore_all_packages" = "All Packages";
+"explore_search_results" = "Search Results";
+"explore_no_results" = "No packages match \"%@\"";
+
+// Storage Analytics
+"storage_title" = "Storage Analytics";
+"storage_subtitle" = "Analyze and optimize your disk footprint";
+"storage_formulae" = "Formulae";
+"storage_casks" = "Casks";
+"storage_cache" = "Cache";
+"storage_total" = "Total";
+"storage_tips" = "Optimization Tips";
+"storage_clear_cache" = "Clear Build Cache";
+"storage_prune_versions" = "Prune Old Versions";
+
+// Onboarding
+"onboard_welcome_title" = "Welcome to OpenBrew";
+"onboard_welcome_subtitle" = "The most powerful, native macOS interface for Homebrew.";
+"onboard_why_homebrew_title" = "Why Homebrew?";
+"onboard_why_homebrew_desc" = "Homebrew is the essential package manager for macOS, allowing you to install tools like Git, Node.js, and even apps like Discord or VS Code from your command line.";
+"onboard_path_title" = "Homebrew Core";
+"onboard_path_subtitle" = "We need to locate your Homebrew installation to manage your packages.";
+"onboard_check_title" = "System Health Check";
+"onboard_check_desc" = "Ensuring your environment is ready for a premium experience.";
+"onboard_complete_title" = "Ready to Brew!";
+"onboard_complete_subtitle" = "Your system is configured and ready to go.";
+"onboard_start_button" = "Start Brewing";
+"onboard_detecting" = "Detecting...";
+"onboard_not_found" = "Homebrew not found. Please install it from brew.sh first.";
